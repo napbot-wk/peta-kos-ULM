@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_da64d4676e7b466b1e29139d1bd3a096 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/marslan390/BeautifyMarker/leaflet-beautify-marker-icon.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/marslan390/BeautifyMarker/leaflet-beautify-marker-icon.min.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_da64d4676e7b466b1e29139d1bd3a096" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_da64d4676e7b466b1e29139d1bd3a096 = L.map(
+                "map_da64d4676e7b466b1e29139d1bd3a096",
+                {
+                    center: [-3.4450699, 114.8420286],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 14,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_6be5fcce58a856cd95fc04808922a2fa = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_6be5fcce58a856cd95fc04808922a2fa.addTo(map_da64d4676e7b466b1e29139d1bd3a096);
+        
+    
+            var marker_a32dc7e0d3bba9bd22228d3ab6042ad7 = L.marker(
+                [-3.4450699, 114.8420286],
+                {
+}
+            ).addTo(map_da64d4676e7b466b1e29139d1bd3a096);
+        
+    
+            var icon_2b2af7681580ec1e52b9e6b041ed5821 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8f18c88ae807998d63494160c34a2e0b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4948fce916a06f360d73c8645936680c = $(`<div id="html_4948fce916a06f360d73c8645936680c" style="width: 100.0%; height: 100.0%;">ULM Kampus II</div>`)[0];
+                popup_8f18c88ae807998d63494160c34a2e0b.setContent(html_4948fce916a06f360d73c8645936680c);
+            
+        
+
+        marker_a32dc7e0d3bba9bd22228d3ab6042ad7.bindPopup(popup_8f18c88ae807998d63494160c34a2e0b)
+        ;
+
+        
+    
+    
+            marker_a32dc7e0d3bba9bd22228d3ab6042ad7.bindTooltip(
+                `<div>
+                     ULM Kampus II
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a32dc7e0d3bba9bd22228d3ab6042ad7.setIcon(icon_2b2af7681580ec1e52b9e6b041ed5821);
+            
+    
+            var circle_5c051b5f7e2b7c968c92e0c2751d3702 = L.circle(
+                [-3.4450699, 114.8420286],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.08, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1000, "stroke": true, "weight": 3}
+            ).addTo(map_da64d4676e7b466b1e29139d1bd3a096);
+        
+    
+            var circle_8e70421c2864e02a1b553a767eea964e = L.circle(
+                [-3.4450699, 114.8420286],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.08, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 2000, "stroke": true, "weight": 3}
+            ).addTo(map_da64d4676e7b466b1e29139d1bd3a096);
+        
+    
+            var circle_2d67faffba3b2efab0943c8ed8b89cba = L.circle(
+                [-3.4450699, 114.8420286],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.08, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_da64d4676e7b466b1e29139d1bd3a096);
+        
+    
+            var marker_0b63063fe11a7de19bb63802227bf431 = L.marker(
+                [-3.451443, 114.8426447],
+                {
+}
+            ).addTo(map_da64d4676e7b466b1e29139d1bd3a096);
+        
+    
+            var beautify_icon_3076d2b71a65e67b1ee5adb7e03967f4 = new L.BeautifyIcon.icon(
+                {
+  "borderWidth": 3,
+  "borderColor": "blue",
+  "textColor": "white",
+  "backgroundColor": "blue",
+  "innerIconStyle": "",
+  "spin": false,
+  "isAlphaNumericIcon": true,
+  "text": 1,
+}
+            )
+            marker_0b63063fe11a7de19bb63802227bf431.setIcon(beautify_icon_3076d2b71a65e67b1ee5adb7e03967f4);
+        
+    
+        var popup_9bd8367881a20c3543a276e268df8b97 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_869347da42036239f14f3638c49af764 = $(`<div id="html_869347da42036239f14f3638c49af764" style="width: 100.0%; height: 100.0%;">     <b>Kost Diani Intansari</b><br>     Cluster: C1<br>     Harga: Rp 550,000     </div>`)[0];
+                popup_9bd8367881a20c3543a276e268df8b97.setContent(html_869347da42036239f14f3638c49af764);
+            
+        
+
+        marker_0b63063fe11a7de19bb63802227bf431.bindPopup(popup_9bd8367881a20c3543a276e268df8b97)
+        ;
+
+        
+    
+    
+            marker_0b63063fe11a7de19bb63802227bf431.bindTooltip(
+                `<div>
+                     Kost Diani Intansari
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0b63063fe11a7de19bb63802227bf431.setIcon(beautify_icon_3076d2b71a65e67b1ee5adb7e03967f4);
+            
+    
+            var marker_68ed0c5a6df3866568baa8ef3092087a = L.marker(
+                [-3.4506875, 114.8506875],
+                {
+}
+            ).addTo(map_da64d4676e7b466b1e29139d1bd3a096);
+        
+    
+            var beautify_icon_5dc9036facce33498a068a06a3b4f2d0 = new L.BeautifyIcon.icon(
+                {
+  "borderWidth": 3,
+  "borderColor": "blue",
+  "textColor": "white",
+  "backgroundColor": "blue",
+  "innerIconStyle": "",
+  "spin": false,
+  "isAlphaNumericIcon": true,
+  "text": 2,
+}
+            )
+            marker_68ed0c5a6df3866568baa8ef3092087a.setIcon(beautify_icon_5dc9036facce33498a068a06a3b4f2d0);
+        
+    
+        var popup_08e102d9753936336b1914ec56cb1549 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_df978b28dca38ce149d4f1ad0fde158d = $(`<div id="html_df978b28dca38ce149d4f1ad0fde158d" style="width: 100.0%; height: 100.0%;">     <b>Kost Iy Yasha</b><br>     Cluster: C1<br>     Harga: Rp 650,000     </div>`)[0];
+                popup_08e102d9753936336b1914ec56cb1549.setContent(html_df978b28dca38ce149d4f1ad0fde158d);
+            
+        
+
+        marker_68ed0c5a6df3866568baa8ef3092087a.bindPopup(popup_08e102d9753936336b1914ec56cb1549)
+        ;
+
+        
+    
+    
+            marker_68ed0c5a6df3866568baa8ef3092087a.bindTooltip(
+                `<div>
+                     Kost Iy Yasha
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_68ed0c5a6df3866568baa8ef3092087a.setIcon(beautify_icon_5dc9036facce33498a068a06a3b4f2d0);
+            
+    
+            var marker_28c398bfd19492e0ec6271ace8ecf34a = L.marker(
+                [-3.4529349, 114.8430403],
+                {
+}
+            ).addTo(map_da64d4676e7b466b1e29139d1bd3a096);
+        
+    
+            var beautify_icon_ad21ce7966f3a182025c328f7094dc93 = new L.BeautifyIcon.icon(
+                {
+  "borderWidth": 3,
+  "borderColor": "blue",
+  "textColor": "white",
+  "backgroundColor": "blue",
+  "innerIconStyle": "",
+  "spin": false,
+  "isAlphaNumericIcon": true,
+  "text": 3,
+}
+            )
+            marker_28c398bfd19492e0ec6271ace8ecf34a.setIcon(beautify_icon_ad21ce7966f3a182025c328f7094dc93);
+        
+    
+        var popup_736136abf9faa0cc91ed694802be4dc2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b2b3322d850dcb5a9ac1199903d62e46 = $(`<div id="html_b2b3322d850dcb5a9ac1199903d62e46" style="width: 100.0%; height: 100.0%;">     <b>Kost Lita Tipe A</b><br>     Cluster: C1<br>     Harga: Rp 550,000     </div>`)[0];
+                popup_736136abf9faa0cc91ed694802be4dc2.setContent(html_b2b3322d850dcb5a9ac1199903d62e46);
+            
+        
+
+        marker_28c398bfd19492e0ec6271ace8ecf34a.bindPopup(popup_736136abf9faa0cc91ed694802be4dc2)
+        ;
+
+        
+    
+    
+            marker_28c398bfd19492e0ec6271ace8ecf34a.bindTooltip(
+                `<div>
+                     Kost Lita Tipe A
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_28c398bfd19492e0ec6271ace8ecf34a.setIcon(beautify_icon_ad21ce7966f3a182025c328f7094dc93);
+            
+    
+            var marker_edaa7f03dd7e56cd714b16c36363c471 = L.marker(
+                [-3.447006, 114.830512],
+                {
+}
+            ).addTo(map_da64d4676e7b466b1e29139d1bd3a096);
+        
+    
+            var beautify_icon_81a14948bacb7dc49b9c02443c971700 = new L.BeautifyIcon.icon(
+                {
+  "borderWidth": 3,
+  "borderColor": "purple",
+  "textColor": "white",
+  "backgroundColor": "purple",
+  "innerIconStyle": "",
+  "spin": false,
+  "isAlphaNumericIcon": true,
+  "text": 4,
+}
+            )
+            marker_edaa7f03dd7e56cd714b16c36363c471.setIcon(beautify_icon_81a14948bacb7dc49b9c02443c971700);
+        
+    
+        var popup_6bc1c26a1c109be4ade1c924d48fc5de = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_14dbd4171c22e35723ea62d6fc5ee58f = $(`<div id="html_14dbd4171c22e35723ea62d6fc5ee58f" style="width: 100.0%; height: 100.0%;">     <b>Kost Fratello 2 Tipe A</b><br>     Cluster: C2<br>     Harga: Rp 1,350,000     </div>`)[0];
+                popup_6bc1c26a1c109be4ade1c924d48fc5de.setContent(html_14dbd4171c22e35723ea62d6fc5ee58f);
+            
+        
+
+        marker_edaa7f03dd7e56cd714b16c36363c471.bindPopup(popup_6bc1c26a1c109be4ade1c924d48fc5de)
+        ;
+
+        
+    
+    
+            marker_edaa7f03dd7e56cd714b16c36363c471.bindTooltip(
+                `<div>
+                     Kost Fratello 2 Tipe A
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_edaa7f03dd7e56cd714b16c36363c471.setIcon(beautify_icon_81a14948bacb7dc49b9c02443c971700);
+            
+    
+            var marker_494adaaae3e50412ba542c1dc6f32300 = L.marker(
+                [-3.4564813147817, 114.84378531575],
+                {
+}
+            ).addTo(map_da64d4676e7b466b1e29139d1bd3a096);
+        
+    
+            var beautify_icon_3d257ac1ed69a8899996564679dbf266 = new L.BeautifyIcon.icon(
+                {
+  "borderWidth": 3,
+  "borderColor": "purple",
+  "textColor": "white",
+  "backgroundColor": "purple",
+  "innerIconStyle": "",
+  "spin": false,
+  "isAlphaNumericIcon": true,
+  "text": 5,
+}
+            )
+            marker_494adaaae3e50412ba542c1dc6f32300.setIcon(beautify_icon_3d257ac1ed69a8899996564679dbf266);
+        
+    
+        var popup_0779fdcb7a463a3f15c809b724088857 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_79a0de1a33caa621a75f4c7dd8f621c0 = $(`<div id="html_79a0de1a33caa621a75f4c7dd8f621c0" style="width: 100.0%; height: 100.0%;">     <b>Kost Alypia</b><br>     Cluster: C2<br>     Harga: Rp 900,000     </div>`)[0];
+                popup_0779fdcb7a463a3f15c809b724088857.setContent(html_79a0de1a33caa621a75f4c7dd8f621c0);
+            
+        
+
+        marker_494adaaae3e50412ba542c1dc6f32300.bindPopup(popup_0779fdcb7a463a3f15c809b724088857)
+        ;
+
+        
+    
+    
+            marker_494adaaae3e50412ba542c1dc6f32300.bindTooltip(
+                `<div>
+                     Kost Alypia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_494adaaae3e50412ba542c1dc6f32300.setIcon(beautify_icon_3d257ac1ed69a8899996564679dbf266);
+            
+    
+            var marker_d03bf78d77b7773e8cdab6f797319601 = L.marker(
+                [-3.4541627, 114.8457661],
+                {
+}
+            ).addTo(map_da64d4676e7b466b1e29139d1bd3a096);
+        
+    
+            var beautify_icon_6aa03e46694fc10ec5cd27fff3754891 = new L.BeautifyIcon.icon(
+                {
+  "borderWidth": 3,
+  "borderColor": "purple",
+  "textColor": "white",
+  "backgroundColor": "purple",
+  "innerIconStyle": "",
+  "spin": false,
+  "isAlphaNumericIcon": true,
+  "text": 6,
+}
+            )
+            marker_d03bf78d77b7773e8cdab6f797319601.setIcon(beautify_icon_6aa03e46694fc10ec5cd27fff3754891);
+        
+    
+        var popup_64eafe2dca2cdf358e55e2df0791f925 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6ad42e52d3e2fec509f76adf43d24ce2 = $(`<div id="html_6ad42e52d3e2fec509f76adf43d24ce2" style="width: 100.0%; height: 100.0%;">     <b>Kost Ayunda Tipe A</b><br>     Cluster: C2<br>     Harga: Rp 1,300,000     </div>`)[0];
+                popup_64eafe2dca2cdf358e55e2df0791f925.setContent(html_6ad42e52d3e2fec509f76adf43d24ce2);
+            
+        
+
+        marker_d03bf78d77b7773e8cdab6f797319601.bindPopup(popup_64eafe2dca2cdf358e55e2df0791f925)
+        ;
+
+        
+    
+    
+            marker_d03bf78d77b7773e8cdab6f797319601.bindTooltip(
+                `<div>
+                     Kost Ayunda Tipe A
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d03bf78d77b7773e8cdab6f797319601.setIcon(beautify_icon_6aa03e46694fc10ec5cd27fff3754891);
+            
+</script>
+</html>
